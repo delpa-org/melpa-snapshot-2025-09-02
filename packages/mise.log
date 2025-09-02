@@ -1,0 +1,18 @@
+Package: mise
+Fetcher: github
+Source:  https://github.com/eki3z/mise.el
+
+Updating /mnt/store/melpa/working/mise/
+Checking out 9c7e891ddbe5726fd26943f4abed9fee800aac18
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mise/
+  to /tmp/mise9uDnZG/mise-20250804.517
+    mise.el -> mise.el
+Created mise-20250804.517.tar containing:
+  mise-20250804.517/
+  mise-20250804.517/mise-pkg.el
+  mise-20250804.517/mise.el
+ ✓ Success:
+  2025-09-02T00:46:30+0000  mise-20250804.517.entry
+  2025-09-02T00:46:30+0000  mise-20250804.517.tar
+Built mise in 2.104s, finished at 2025-09-02T00:46:31+0000

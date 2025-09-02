@@ -1,0 +1,18 @@
+Package: prog-face-refine
+Fetcher: codeberg
+Source:  https://codeberg.org/ideasman42/emacs-prog-face-refine
+
+Updating /mnt/store/melpa/working/prog-face-refine/
+Checking out 2205eeb6fa0b4e2b71e27a87683a40183a0c829e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/prog-face-refine/
+  to /tmp/prog-face-refine7qu83i/prog-face-refine-20250611.331
+    prog-face-refine.el -> prog-face-refine.el
+Created prog-face-refine-20250611.331.tar containing:
+  prog-face-refine-20250611.331/
+  prog-face-refine-20250611.331/prog-face-refine-pkg.el
+  prog-face-refine-20250611.331/prog-face-refine.el
+ ✓ Success:
+  2025-09-02T00:59:47+0000  prog-face-refine-20250611.331.entry
+  2025-09-02T00:59:47+0000  prog-face-refine-20250611.331.tar
+Built prog-face-refine in 6.893s, finished at 2025-09-02T00:59:47+0000

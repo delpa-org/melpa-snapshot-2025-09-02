@@ -1,0 +1,18 @@
+Package: outline-indent
+Fetcher: github
+Source:  https://github.com/jamescherti/outline-indent.el
+
+Updating /mnt/store/melpa/working/outline-indent/
+Checking out f90eeb3aa4a0ca7d9c369712e20d219d7f156411
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/outline-indent/
+  to /tmp/outline-indentKOHhDD/outline-indent-20250828.2333
+    outline-indent.el -> outline-indent.el
+Created outline-indent-20250828.2333.tar containing:
+  outline-indent-20250828.2333/
+  outline-indent-20250828.2333/outline-indent-pkg.el
+  outline-indent-20250828.2333/outline-indent.el
+ ✓ Success:
+  2025-09-02T00:54:59+0000  outline-indent-20250828.2333.entry
+  2025-09-02T00:54:59+0000  outline-indent-20250828.2333.tar
+Built outline-indent in 1.777s, finished at 2025-09-02T00:55:00+0000

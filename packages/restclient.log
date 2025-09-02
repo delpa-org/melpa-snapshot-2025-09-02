@@ -1,0 +1,18 @@
+Package: restclient
+Fetcher: github
+Source:  https://github.com/emacsorphanage/restclient
+
+Updating /mnt/store/melpa/working/restclient/
+Checking out ad97f666b607b1947aae4bcfb5b91fb3b0d97b87
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/restclient/
+  to /tmp/restclientpgfDOf/restclient-20250817.0
+    restclient.el -> restclient.el
+Created restclient-20250817.0.tar containing:
+  restclient-20250817.0/
+  restclient-20250817.0/restclient-pkg.el
+  restclient-20250817.0/restclient.el
+ ✓ Success:
+  2025-09-02T01:03:15+0000  restclient-20250817.0.entry
+  2025-09-02T01:03:15+0000  restclient-20250817.0.tar
+Built restclient in 4.207s, finished at 2025-09-02T01:03:17+0000

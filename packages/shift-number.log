@@ -1,0 +1,18 @@
+Package: shift-number
+Fetcher: codeberg
+Source:  https://codeberg.org/ideasman42/emacs-shift-number
+
+Updating /mnt/store/melpa/working/shift-number/
+Checking out cad82f36077569b337e29c85c13ab19770ff8e2a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/shift-number/
+  to /tmp/shift-numberwLLVbk/shift-number-20250831.406
+    shift-number.el -> shift-number.el
+Created shift-number-20250831.406.tar containing:
+  shift-number-20250831.406/
+  shift-number-20250831.406/shift-number-pkg.el
+  shift-number-20250831.406/shift-number.el
+ ✓ Success:
+  2025-09-02T01:05:56+0000  shift-number-20250831.406.entry
+  2025-09-02T01:05:56+0000  shift-number-20250831.406.tar
+Built shift-number in 4.090s, finished at 2025-09-02T01:05:57+0000

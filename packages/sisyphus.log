@@ -1,0 +1,18 @@
+Package: sisyphus
+Fetcher: github
+Source:  https://github.com/magit/sisyphus
+
+Updating /mnt/store/melpa/working/sisyphus/
+Checking out 9c9fc0624308fba0fe0cc112d1e4de21db81803f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/sisyphus/
+  to /tmp/sisyphusyCz2ee/sisyphus-20250801.950
+    sisyphus.el -> sisyphus.el
+Created sisyphus-20250801.950.tar containing:
+  sisyphus-20250801.950/
+  sisyphus-20250801.950/sisyphus-pkg.el
+  sisyphus-20250801.950/sisyphus.el
+ ✓ Success:
+  2025-09-02T01:06:33+0000  sisyphus-20250801.950.entry
+  2025-09-02T01:06:33+0000  sisyphus-20250801.950.tar
+Built sisyphus in 2.700s, finished at 2025-09-02T01:06:33+0000

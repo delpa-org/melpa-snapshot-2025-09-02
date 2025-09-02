@@ -1,0 +1,28 @@
+Package: mpvi
+Fetcher: github
+Source:  https://github.com/lorniu/mpvi
+
+Updating /mnt/store/melpa/working/mpvi/
+Checking out d5dd6320be6c3aa29523503038d77e0af15efb55
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mpvi/
+  to /tmp/mpviwPRshG/mpvi-20250901.1524
+    mpvi-bilibili.el -> mpvi-bilibili.el
+    mpvi-emms.el -> mpvi-emms.el
+    mpvi-living.el -> mpvi-living.el
+    mpvi-subtitle.el -> mpvi-subtitle.el
+    mpvi-websocket.el -> mpvi-websocket.el
+    mpvi.el -> mpvi.el
+Created mpvi-20250901.1524.tar containing:
+  mpvi-20250901.1524/
+  mpvi-20250901.1524/mpvi-bilibili.el
+  mpvi-20250901.1524/mpvi-emms.el
+  mpvi-20250901.1524/mpvi-living.el
+  mpvi-20250901.1524/mpvi-pkg.el
+  mpvi-20250901.1524/mpvi-subtitle.el
+  mpvi-20250901.1524/mpvi-websocket.el
+  mpvi-20250901.1524/mpvi.el
+ ✓ Success:
+  2025-09-02T00:47:30+0000  mpvi-20250901.1524.entry
+  2025-09-02T00:47:30+0000  mpvi-20250901.1524.tar
+Built mpvi in 3.435s, finished at 2025-09-02T00:47:31+0000

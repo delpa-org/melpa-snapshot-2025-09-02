@@ -1,0 +1,18 @@
+Package: vim-tab-bar
+Fetcher: github
+Source:  https://github.com/jamescherti/vim-tab-bar.el
+
+Updating /mnt/store/melpa/working/vim-tab-bar/
+Checking out 6fdb71cbb74449d9cc5492159691ee3d2eb42eab
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/vim-tab-bar/
+  to /tmp/vim-tab-bar3tQjja/vim-tab-bar-20250820.1631
+    vim-tab-bar.el -> vim-tab-bar.el
+Created vim-tab-bar-20250820.1631.tar containing:
+  vim-tab-bar-20250820.1631/
+  vim-tab-bar-20250820.1631/vim-tab-bar-pkg.el
+  vim-tab-bar-20250820.1631/vim-tab-bar.el
+ ✓ Success:
+  2025-09-02T01:15:02+0000  vim-tab-bar-20250820.1631.entry
+  2025-09-02T01:15:02+0000  vim-tab-bar-20250820.1631.tar
+Built vim-tab-bar in 3.279s, finished at 2025-09-02T01:15:03+0000

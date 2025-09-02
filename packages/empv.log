@@ -1,0 +1,18 @@
+Package: empv
+Fetcher: github
+Source:  https://github.com/isamert/empv.el
+
+Updating /mnt/store/melpa/working/empv/
+Checking out bed303905524f369bb4ffe54ca20a8e9d6b42216
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/empv/
+  to /tmp/empvdV8C92/empv-20250830.1705
+    empv.el -> empv.el
+Created empv-20250830.1705.tar containing:
+  empv-20250830.1705/
+  empv-20250830.1705/empv-pkg.el
+  empv-20250830.1705/empv.el
+ ✓ Success:
+  2025-09-02T00:20:38+0000  empv-20250830.1705.entry
+  2025-09-02T00:20:37+0000  empv-20250830.1705.tar
+Built empv in 3.025s, finished at 2025-09-02T00:20:38+0000

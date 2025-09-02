@@ -1,0 +1,30 @@
+Package: ghub
+Fetcher: github
+Source:  https://github.com/magit/ghub
+
+Updating /mnt/store/melpa/working/ghub/
+Checking out 8d6f6e5d949f0afdd56c61f6f88936b68e976786
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ghub/
+  to /tmp/ghubnBzPXL/ghub-20250823.2101
+  ! lisp/ghub-graphql.el -> ghub-graphql.el
+  ! lisp/ghub-legacy.el -> ghub-legacy.el
+  ! lisp/ghub.el -> ghub.el
+  ! lisp/gsexp.el -> gsexp.el
+  ! docs/ghub.texi -> ghub.texi
+    .dir-locals.el -> .dir-locals.el
+Generating ghub.info
+Created ghub-20250823.2101.tar containing:
+  ghub-20250823.2101/
+  ghub-20250823.2101/.dir-locals.el
+  ghub-20250823.2101/dir
+  ghub-20250823.2101/ghub-graphql.el
+  ghub-20250823.2101/ghub-legacy.el
+  ghub-20250823.2101/ghub-pkg.el
+  ghub-20250823.2101/ghub.el
+  ghub-20250823.2101/ghub.info
+  ghub-20250823.2101/gsexp.el
+ ✓ Success:
+  2025-09-02T00:29:27+0000  ghub-20250823.2101.entry
+  2025-09-02T00:29:27+0000  ghub-20250823.2101.tar
+Built ghub in 5.404s, finished at 2025-09-02T00:29:28+0000

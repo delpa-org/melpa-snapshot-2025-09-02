@@ -1,0 +1,56 @@
+Package: circe
+Fetcher: github
+Source:  https://github.com/emacs-circe/circe
+
+Updating /mnt/store/melpa/working/circe/
+Checking out 7baf6eef3462b85dc98132f51c860ed5fea0966c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/circe/
+  to /tmp/circeZYZZSE/circe-20250901.0
+    circe-chanop.el -> circe-chanop.el
+    circe-color-nicks.el -> circe-color-nicks.el
+    circe-compat.el -> circe-compat.el
+    circe-display-images.el -> circe-display-images.el
+    circe-lagmon.el -> circe-lagmon.el
+    circe-new-day-notifier.el -> circe-new-day-notifier.el
+    circe.el -> circe.el
+    irc.el -> irc.el
+    lcs.el -> lcs.el
+    lui-autopaste.el -> lui-autopaste.el
+    lui-format.el -> lui-format.el
+    lui-irc-colors.el -> lui-irc-colors.el
+    lui-logging.el -> lui-logging.el
+    lui-track-bar.el -> lui-track-bar.el
+    lui-track.el -> lui-track.el
+    lui.el -> lui.el
+    make-tls-process.el -> make-tls-process.el
+    shorten.el -> shorten.el
+    tracking.el -> tracking.el
+Created circe-20250901.0.tar containing:
+  circe-20250901.0/
+  circe-20250901.0/circe-chanop.el
+  circe-20250901.0/circe-color-nicks.el
+  circe-20250901.0/circe-compat.el
+  circe-20250901.0/circe-display-images.el
+  circe-20250901.0/circe-lagmon.el
+  circe-20250901.0/circe-new-day-notifier.el
+  circe-20250901.0/circe-pkg.el
+  circe-20250901.0/circe.el
+  circe-20250901.0/irc.el
+  circe-20250901.0/lcs.el
+  circe-20250901.0/lui-autopaste.el
+  circe-20250901.0/lui-format.el
+  circe-20250901.0/lui-irc-colors.el
+  circe-20250901.0/lui-logging.el
+  circe-20250901.0/lui-track-bar.el
+  circe-20250901.0/lui-track.el
+  circe-20250901.0/lui.el
+  circe-20250901.0/make-tls-process.el
+  circe-20250901.0/shorten.el
+  circe-20250901.0/tracking.el
+ ✓ Success:
+  2025-09-01T21:42:26+0000  circe-20250831.2025.entry
+  2025-09-01T21:42:25+0000  circe-20250831.2025.tar
+  2025-09-02T00:09:21+0000  circe-20250901.0.entry
+  2025-09-02T00:09:21+0000  circe-20250901.0.tar
+Built circe in 3.982s, finished at 2025-09-02T00:09:22+0000

@@ -1,0 +1,25 @@
+Package: transient
+Fetcher: github
+Source:  https://github.com/magit/transient
+
+Updating /mnt/store/melpa/working/transient/
+Checking out 1d109f34b7c6af7af830c141bb0a3b4d33803e75
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/transient/
+  to /tmp/transient29ALg8/transient-20250901.2116
+  ! lisp/transient.el -> transient.el
+  ! docs/gpl.texi -> gpl.texi
+  ! docs/transient.texi -> transient.texi
+Generating gpl.info
+Generating transient.info
+Created transient-20250901.2116.tar containing:
+  transient-20250901.2116/
+  transient-20250901.2116/dir
+  transient-20250901.2116/gpl.info
+  transient-20250901.2116/transient-pkg.el
+  transient-20250901.2116/transient.el
+  transient-20250901.2116/transient.info
+ ✓ Success:
+  2025-09-02T01:12:28+0000  transient-20250901.2116.entry
+  2025-09-02T01:12:28+0000  transient-20250901.2116.tar
+Built transient in 8.053s, finished at 2025-09-02T01:12:29+0000

@@ -1,0 +1,30 @@
+Package: eca
+Fetcher: github
+Source:  https://github.com/editor-code-assistant/eca-emacs
+
+Updating /mnt/store/melpa/working/eca/
+Checking out 986b068bdde2ff332025013f700901ae4cc42c5d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/eca/
+  to /tmp/eca71ZFHZ/eca-20250901.1926
+    eca-api.el -> eca-api.el
+    eca-chat.el -> eca-chat.el
+    eca-editor.el -> eca-editor.el
+    eca-mcp.el -> eca-mcp.el
+    eca-process.el -> eca-process.el
+    eca-util.el -> eca-util.el
+    eca.el -> eca.el
+Created eca-20250901.1926.tar containing:
+  eca-20250901.1926/
+  eca-20250901.1926/eca-api.el
+  eca-20250901.1926/eca-chat.el
+  eca-20250901.1926/eca-editor.el
+  eca-20250901.1926/eca-mcp.el
+  eca-20250901.1926/eca-pkg.el
+  eca-20250901.1926/eca-process.el
+  eca-20250901.1926/eca-util.el
+  eca-20250901.1926/eca.el
+ ✓ Success:
+  2025-09-02T00:18:12+0000  eca-20250901.1926.entry
+  2025-09-02T00:18:12+0000  eca-20250901.1926.tar
+Built eca in 3.706s, finished at 2025-09-02T00:18:13+0000

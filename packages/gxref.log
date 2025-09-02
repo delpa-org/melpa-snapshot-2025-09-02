@@ -1,0 +1,18 @@
+Package: gxref
+Fetcher: github
+Source:  https://github.com/dedi/gxref
+
+Updating /mnt/store/melpa/working/gxref/
+Checking out 380b02c3c3c2586c828456716eef6a6392bb043b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gxref/
+  to /tmp/gxref1xjEQN/gxref-20170411.1753
+    gxref.el -> gxref.el
+Created gxref-20170411.1753.tar containing:
+  gxref-20170411.1753/
+  gxref-20170411.1753/gxref-pkg.el
+  gxref-20170411.1753/gxref.el
+ ✓ Success:
+  2025-09-02T00:32:03+0000  gxref-20170411.1753.entry
+  2025-09-02T00:32:02+0000  gxref-20170411.1753.tar
+Built gxref in 3.214s, finished at 2025-09-02T00:32:04+0000

@@ -1,0 +1,44 @@
+Package: vertico
+Fetcher: github
+Source:  https://github.com/minad/vertico
+
+Updating /mnt/store/melpa/working/vertico/
+Checking out 79cec4071853d4d5d9384af30290058a63005c43
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/vertico/
+  to /tmp/verticoS80aLQ/vertico-20250901.1440
+    vertico.el -> vertico.el
+  ! extensions/vertico-buffer.el -> vertico-buffer.el
+  ! extensions/vertico-directory.el -> vertico-directory.el
+  ! extensions/vertico-flat.el -> vertico-flat.el
+  ! extensions/vertico-grid.el -> vertico-grid.el
+  ! extensions/vertico-indexed.el -> vertico-indexed.el
+  ! extensions/vertico-mouse.el -> vertico-mouse.el
+  ! extensions/vertico-multiform.el -> vertico-multiform.el
+  ! extensions/vertico-quick.el -> vertico-quick.el
+  ! extensions/vertico-repeat.el -> vertico-repeat.el
+  ! extensions/vertico-reverse.el -> vertico-reverse.el
+  ! extensions/vertico-sort.el -> vertico-sort.el
+  ! extensions/vertico-suspend.el -> vertico-suspend.el
+  ! extensions/vertico-unobtrusive.el -> vertico-unobtrusive.el
+Created vertico-20250901.1440.tar containing:
+  vertico-20250901.1440/
+  vertico-20250901.1440/vertico-buffer.el
+  vertico-20250901.1440/vertico-directory.el
+  vertico-20250901.1440/vertico-flat.el
+  vertico-20250901.1440/vertico-grid.el
+  vertico-20250901.1440/vertico-indexed.el
+  vertico-20250901.1440/vertico-mouse.el
+  vertico-20250901.1440/vertico-multiform.el
+  vertico-20250901.1440/vertico-pkg.el
+  vertico-20250901.1440/vertico-quick.el
+  vertico-20250901.1440/vertico-repeat.el
+  vertico-20250901.1440/vertico-reverse.el
+  vertico-20250901.1440/vertico-sort.el
+  vertico-20250901.1440/vertico-suspend.el
+  vertico-20250901.1440/vertico-unobtrusive.el
+  vertico-20250901.1440/vertico.el
+ ✓ Success:
+  2025-09-02T01:14:54+0000  vertico-20250901.1440.entry
+  2025-09-02T01:14:54+0000  vertico-20250901.1440.tar
+Built vertico in 4.264s, finished at 2025-09-02T01:14:55+0000

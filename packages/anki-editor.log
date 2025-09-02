@@ -1,0 +1,20 @@
+Package: anki-editor
+Fetcher: github
+Source:  https://github.com/anki-editor/anki-editor
+
+Updating /mnt/store/melpa/working/anki-editor/
+Checking out 0a889b50922af6b1fb5086ceaa344b3201e8547e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/anki-editor/
+  to /tmp/anki-editorIg9vjV/anki-editor-20250723.920
+    anki-editor-ui.el -> anki-editor-ui.el
+    anki-editor.el -> anki-editor.el
+Created anki-editor-20250723.920.tar containing:
+  anki-editor-20250723.920/
+  anki-editor-20250723.920/anki-editor-pkg.el
+  anki-editor-20250723.920/anki-editor-ui.el
+  anki-editor-20250723.920/anki-editor.el
+ ✓ Success:
+  2025-09-02T00:03:31+0000  anki-editor-20250723.920.entry
+  2025-09-02T00:03:31+0000  anki-editor-20250723.920.tar
+Built anki-editor in 2.400s, finished at 2025-09-02T00:03:32+0000

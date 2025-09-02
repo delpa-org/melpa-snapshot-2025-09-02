@@ -1,0 +1,20 @@
+Package: easy-hugo
+Fetcher: github
+Source:  https://github.com/masasam/emacs-easy-hugo
+
+Updating /mnt/store/melpa/working/easy-hugo/
+Checking out abd6799bd541195c8239c8c9085ed398ffe744ba
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/easy-hugo/
+  to /tmp/easy-hugolkkd1M/easy-hugo-20250829.628
+    easy-hugo-transient.el -> easy-hugo-transient.el
+    easy-hugo.el -> easy-hugo.el
+Created easy-hugo-20250829.628.tar containing:
+  easy-hugo-20250829.628/
+  easy-hugo-20250829.628/easy-hugo-pkg.el
+  easy-hugo-20250829.628/easy-hugo-transient.el
+  easy-hugo-20250829.628/easy-hugo.el
+ ✓ Success:
+  2025-09-02T00:18:03+0000  easy-hugo-20250829.628.entry
+  2025-09-02T00:18:03+0000  easy-hugo-20250829.628.tar
+Built easy-hugo in 3.100s, finished at 2025-09-02T00:18:04+0000

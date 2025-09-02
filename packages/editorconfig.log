@@ -1,0 +1,32 @@
+Package: editorconfig
+Fetcher: github
+Source:  https://github.com/editorconfig/editorconfig-emacs
+
+Updating /mnt/store/melpa/working/editorconfig/
+Checking out 0c2d853aff146fa3dad4fa6a0a2c05a4b6bc47e6
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/editorconfig/
+  to /tmp/editorconfigmXibXQ/editorconfig-20250809.139
+    editorconfig-conf-mode.el -> editorconfig-conf-mode.el
+    editorconfig-core-handle.el -> editorconfig-core-handle.el
+    editorconfig-core.el -> editorconfig-core.el
+    editorconfig-fnmatch.el -> editorconfig-fnmatch.el
+    editorconfig-tools.el -> editorconfig-tools.el
+    editorconfig.el -> editorconfig.el
+  ! doc/editorconfig.texi -> editorconfig.texi
+Generating editorconfig.info
+Created editorconfig-20250809.139.tar containing:
+  editorconfig-20250809.139/
+  editorconfig-20250809.139/dir
+  editorconfig-20250809.139/editorconfig-conf-mode.el
+  editorconfig-20250809.139/editorconfig-core-handle.el
+  editorconfig-20250809.139/editorconfig-core.el
+  editorconfig-20250809.139/editorconfig-fnmatch.el
+  editorconfig-20250809.139/editorconfig-pkg.el
+  editorconfig-20250809.139/editorconfig-tools.el
+  editorconfig-20250809.139/editorconfig.el
+  editorconfig-20250809.139/editorconfig.info
+ ✓ Success:
+  2025-09-02T00:18:28+0000  editorconfig-20250809.139.entry
+  2025-09-02T00:18:28+0000  editorconfig-20250809.139.tar
+Built editorconfig in 4.282s, finished at 2025-09-02T00:18:29+0000

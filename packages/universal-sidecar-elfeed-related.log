@@ -1,0 +1,18 @@
+Package: universal-sidecar-elfeed-related
+Fetcher: sourcehut
+Source:  https://git.sr.ht/~swflint/emacs-universal-sidecar
+
+Updating /mnt/store/melpa/working/universal-sidecar-elfeed-related/
+Checking out c7f17d5377c8d97a72f6548a82d6b259dfc8fc07
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/universal-sidecar-elfeed-related/
+  to /tmp/universal-sidecar-elfeed-relatedveJmW9/universal-sidecar-elfeed-related-20250704.342
+    universal-sidecar-elfeed-related.el -> universal-sidecar-elfeed-related.el
+Created universal-sidecar-elfeed-related-20250704.342.tar containing:
+  universal-sidecar-elfeed-related-20250704.342/
+  universal-sidecar-elfeed-related-20250704.342/universal-sidecar-elfeed-related-pkg.el
+  universal-sidecar-elfeed-related-20250704.342/universal-sidecar-elfeed-related.el
+ ✓ Success:
+  2025-09-02T01:13:51+0000  universal-sidecar-elfeed-related-20250704.342.entry
+  2025-09-02T01:13:51+0000  universal-sidecar-elfeed-related-20250704.342.tar
+Built universal-sidecar-elfeed-related in 3.691s, finished at 2025-09-02T01:13:52+0000

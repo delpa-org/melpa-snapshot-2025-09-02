@@ -1,0 +1,30 @@
+Package: wallabag
+Fetcher: github
+Source:  https://github.com/chenyanming/wallabag.el
+
+Updating /mnt/store/melpa/working/wallabag/
+Checking out 5f4da856ef31bea112c6d0491ee22339c1acd725
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/wallabag/
+  to /tmp/wallabag5KvmEN/wallabag-20250421.1046
+    wallabag-db.el -> wallabag-db.el
+    wallabag-faces.el -> wallabag-faces.el
+    wallabag-org.el -> wallabag-org.el
+    wallabag-util.el -> wallabag-util.el
+    wallabag.el -> wallabag.el
+    default.css -> default.css
+    emojis.alist -> emojis.alist
+Created wallabag-20250421.1046.tar containing:
+  wallabag-20250421.1046/
+  wallabag-20250421.1046/default.css
+  wallabag-20250421.1046/emojis.alist
+  wallabag-20250421.1046/wallabag-db.el
+  wallabag-20250421.1046/wallabag-faces.el
+  wallabag-20250421.1046/wallabag-org.el
+  wallabag-20250421.1046/wallabag-pkg.el
+  wallabag-20250421.1046/wallabag-util.el
+  wallabag-20250421.1046/wallabag.el
+ ✓ Success:
+  2025-09-02T01:15:40+0000  wallabag-20250421.1046.entry
+  2025-09-02T01:15:39+0000  wallabag-20250421.1046.tar
+Built wallabag in 3.480s, finished at 2025-09-02T01:15:40+0000

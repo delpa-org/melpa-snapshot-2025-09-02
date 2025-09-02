@@ -1,0 +1,18 @@
+Package: consult-project-extra
+Fetcher: github
+Source:  https://github.com/Qkessler/consult-project-extra
+
+Updating /mnt/store/melpa/working/consult-project-extra/
+Checking out 0cdcf7fc04711417ee1e05e9aec21488732438fe
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/consult-project-extra/
+  to /tmp/consult-project-extrazV5Gjv/consult-project-extra-20250729.1123
+    consult-project-extra.el -> consult-project-extra.el
+Created consult-project-extra-20250729.1123.tar containing:
+  consult-project-extra-20250729.1123/
+  consult-project-extra-20250729.1123/consult-project-extra-pkg.el
+  consult-project-extra-20250729.1123/consult-project-extra.el
+ ✓ Success:
+  2025-09-02T00:12:28+0000  consult-project-extra-20250729.1123.entry
+  2025-09-02T00:12:28+0000  consult-project-extra-20250729.1123.tar
+Built consult-project-extra in 3.058s, finished at 2025-09-02T00:12:29+0000

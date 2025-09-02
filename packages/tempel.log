@@ -1,0 +1,18 @@
+Package: tempel
+Fetcher: github
+Source:  https://github.com/minad/tempel
+
+Updating /mnt/store/melpa/working/tempel/
+Checking out 779d9577ac537534fad4221c96e6c565bb14908a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/tempel/
+  to /tmp/tempelp2gVlQ/tempel-20250823.2003
+    tempel.el -> tempel.el
+Created tempel-20250823.2003.tar containing:
+  tempel-20250823.2003/
+  tempel-20250823.2003/tempel-pkg.el
+  tempel-20250823.2003/tempel.el
+ ✓ Success:
+  2025-09-02T01:10:47+0000  tempel-20250823.2003.entry
+  2025-09-02T01:10:47+0000  tempel-20250823.2003.tar
+Built tempel in 3.155s, finished at 2025-09-02T01:10:48+0000

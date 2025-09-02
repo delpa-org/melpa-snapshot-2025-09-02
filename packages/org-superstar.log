@@ -1,0 +1,18 @@
+Package: org-superstar
+Fetcher: github
+Source:  https://github.com/integral-dw/org-superstar-mode
+
+Updating /mnt/store/melpa/working/org-superstar/
+Checking out 6320fc8be629a2e79b46f2271061d3503f65ff1d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-superstar/
+  to /tmp/org-superstarFFlZj5/org-superstar-20250830.1812
+    org-superstar.el -> org-superstar.el
+Created org-superstar-20250830.1812.tar containing:
+  org-superstar-20250830.1812/
+  org-superstar-20250830.1812/org-superstar-pkg.el
+  org-superstar-20250830.1812/org-superstar.el
+ ✓ Success:
+  2025-09-02T00:54:00+0000  org-superstar-20250830.1812.entry
+  2025-09-02T00:54:00+0000  org-superstar-20250830.1812.tar
+Built org-superstar in 1.560s, finished at 2025-09-02T00:54:00+0000

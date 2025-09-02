@@ -1,0 +1,18 @@
+Package: diff-ansi
+Fetcher: codeberg
+Source:  https://codeberg.org/ideasman42/emacs-diff-ansi
+
+Updating /mnt/store/melpa/working/diff-ansi/
+Checking out b5fc7fa7cea4e51dd201306a168d908a6d95c52a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/diff-ansi/
+  to /tmp/diff-ansiDu8Pa4/diff-ansi-20250611.510
+    diff-ansi.el -> diff-ansi.el
+Created diff-ansi-20250611.510.tar containing:
+  diff-ansi-20250611.510/
+  diff-ansi-20250611.510/diff-ansi-pkg.el
+  diff-ansi-20250611.510/diff-ansi.el
+ ✓ Success:
+  2025-09-02T00:15:18+0000  diff-ansi-20250611.510.entry
+  2025-09-02T00:15:18+0000  diff-ansi-20250611.510.tar
+Built diff-ansi in 3.684s, finished at 2025-09-02T00:15:19+0000

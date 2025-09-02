@@ -1,0 +1,40 @@
+Package: jira
+Fetcher: github
+Source:  https://github.com/unmonoqueteclea/jira.el
+
+Updating /mnt/store/melpa/working/jira/
+Checking out f64e2201789ace254fddcd99b7251907abeb1b5a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/jira/
+  to /tmp/jirasorSgJ/jira-20250901.1750
+    jira-actions.el -> jira-actions.el
+    jira-api.el -> jira-api.el
+    jira-complete.el -> jira-complete.el
+    jira-detail.el -> jira-detail.el
+    jira-doc.el -> jira-doc.el
+    jira-fmt.el -> jira-fmt.el
+    jira-issues.el -> jira-issues.el
+    jira-table.el -> jira-table.el
+    jira-tempo.el -> jira-tempo.el
+    jira-users.el -> jira-users.el
+    jira-utils.el -> jira-utils.el
+    jira.el -> jira.el
+Created jira-20250901.1750.tar containing:
+  jira-20250901.1750/
+  jira-20250901.1750/jira-actions.el
+  jira-20250901.1750/jira-api.el
+  jira-20250901.1750/jira-complete.el
+  jira-20250901.1750/jira-detail.el
+  jira-20250901.1750/jira-doc.el
+  jira-20250901.1750/jira-fmt.el
+  jira-20250901.1750/jira-issues.el
+  jira-20250901.1750/jira-pkg.el
+  jira-20250901.1750/jira-table.el
+  jira-20250901.1750/jira-tempo.el
+  jira-20250901.1750/jira-users.el
+  jira-20250901.1750/jira-utils.el
+  jira-20250901.1750/jira.el
+ ✓ Success:
+  2025-09-02T00:39:01+0000  jira-20250901.1750.entry
+  2025-09-02T00:39:00+0000  jira-20250901.1750.tar
+Built jira in 3.597s, finished at 2025-09-02T00:39:01+0000

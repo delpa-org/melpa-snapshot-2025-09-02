@@ -1,0 +1,20 @@
+Package: pydoc
+Fetcher: github
+Source:  https://github.com/statmobile/pydoc
+
+Updating /mnt/store/melpa/working/pydoc/
+Checking out dbfbe0fc9ac1dfb12a202062b6639a1d335ddc49
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pydoc/
+  to /tmp/pydocneuD76/pydoc-20250816.1529
+    pydoc-treesit.el -> pydoc-treesit.el
+    pydoc.el -> pydoc.el
+Created pydoc-20250816.1529.tar containing:
+  pydoc-20250816.1529/
+  pydoc-20250816.1529/pydoc-pkg.el
+  pydoc-20250816.1529/pydoc-treesit.el
+  pydoc-20250816.1529/pydoc.el
+ ✓ Success:
+  2025-09-02T01:00:50+0000  pydoc-20250816.1529.entry
+  2025-09-02T01:00:50+0000  pydoc-20250816.1529.tar
+Built pydoc in 2.884s, finished at 2025-09-02T01:00:50+0000

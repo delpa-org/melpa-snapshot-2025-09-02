@@ -1,0 +1,28 @@
+Package: fennel-mode
+Fetcher: sourcehut
+Source:  https://git.sr.ht/~technomancy/fennel-mode
+
+Updating /mnt/store/melpa/working/fennel-mode/
+Checking out a1ad6354b7c66bfa43f5bf117cf4e41bc33da64c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/fennel-mode/
+  to /tmp/fennel-modeKtgNF7/fennel-mode-20250725.200
+    antifennel.el -> antifennel.el
+    fennel-ls-flymake.el -> fennel-ls-flymake.el
+    fennel-mode.el -> fennel-mode.el
+    fennel-proto-repl.el -> fennel-proto-repl.el
+    fennel-scratch.el -> fennel-scratch.el
+    ob-fennel.el -> ob-fennel.el
+Created fennel-mode-20250725.200.tar containing:
+  fennel-mode-20250725.200/
+  fennel-mode-20250725.200/antifennel.el
+  fennel-mode-20250725.200/fennel-ls-flymake.el
+  fennel-mode-20250725.200/fennel-mode-pkg.el
+  fennel-mode-20250725.200/fennel-mode.el
+  fennel-mode-20250725.200/fennel-proto-repl.el
+  fennel-mode-20250725.200/fennel-scratch.el
+  fennel-mode-20250725.200/ob-fennel.el
+ ✓ Success:
+  2025-09-02T00:24:22+0000  fennel-mode-20250725.200.entry
+  2025-09-02T00:24:22+0000  fennel-mode-20250725.200.tar
+Built fennel-mode in 3.909s, finished at 2025-09-02T00:24:23+0000

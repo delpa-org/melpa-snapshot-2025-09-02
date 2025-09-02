@@ -1,0 +1,18 @@
+Package: pomo-cat
+Fetcher: github
+Source:  https://github.com/kn66/pomo-cat.el
+
+Updating /mnt/store/melpa/working/pomo-cat/
+Checking out a924765965ecc1a8da684f7691bce553ece6f336
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pomo-cat/
+  to /tmp/pomo-catG7xqds/pomo-cat-20250819.1022
+    pomo-cat.el -> pomo-cat.el
+Created pomo-cat-20250819.1022.tar containing:
+  pomo-cat-20250819.1022/
+  pomo-cat-20250819.1022/pomo-cat-pkg.el
+  pomo-cat-20250819.1022/pomo-cat.el
+ ✓ Success:
+  2025-09-02T00:59:00+0000  pomo-cat-20250819.1022.entry
+  2025-09-02T00:59:00+0000  pomo-cat-20250819.1022.tar
+Built pomo-cat in 3.236s, finished at 2025-09-02T00:59:01+0000

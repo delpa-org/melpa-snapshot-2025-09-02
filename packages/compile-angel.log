@@ -1,0 +1,18 @@
+Package: compile-angel
+Fetcher: github
+Source:  https://github.com/jamescherti/compile-angel.el
+
+Updating /mnt/store/melpa/working/compile-angel/
+Checking out 7f71535f032beaca19c349672836d44b1aba299a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/compile-angel/
+  to /tmp/compile-angel2O3XS9/compile-angel-20250827.2007
+    compile-angel.el -> compile-angel.el
+Created compile-angel-20250827.2007.tar containing:
+  compile-angel-20250827.2007/
+  compile-angel-20250827.2007/compile-angel-pkg.el
+  compile-angel-20250827.2007/compile-angel.el
+ ✓ Success:
+  2025-09-02T00:11:54+0000  compile-angel-20250827.2007.entry
+  2025-09-02T00:11:54+0000  compile-angel-20250827.2007.tar
+Built compile-angel in 5.025s, finished at 2025-09-02T00:11:56+0000

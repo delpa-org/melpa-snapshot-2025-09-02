@@ -1,0 +1,18 @@
+Package: stash
+Fetcher: github
+Source:  https://github.com/vermiculus/stash.el
+
+Updating /mnt/store/melpa/working/stash/
+Checking out c2e494d20c752b80ebbdffbf66687b3cdfc425ad
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/stash/
+  to /tmp/stashznAZxf/stash-20151117.1427
+    stash.el -> stash.el
+Created stash-20151117.1427.tar containing:
+  stash-20151117.1427/
+  stash-20151117.1427/stash-pkg.el
+  stash-20151117.1427/stash.el
+ ✓ Success:
+  2025-09-02T01:09:00+0000  stash-20151117.1427.entry
+  2025-09-02T01:08:59+0000  stash-20151117.1427.tar
+Built stash in 3.770s, finished at 2025-09-02T01:09:01+0000

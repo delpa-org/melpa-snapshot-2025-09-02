@@ -1,0 +1,18 @@
+Package: persist-text-scale
+Fetcher: github
+Source:  https://github.com/jamescherti/persist-text-scale.el
+
+Updating /mnt/store/melpa/working/persist-text-scale/
+Checking out 628f484e7f29897c1de743314d52428fd0bafb05
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/persist-text-scale/
+  to /tmp/persist-text-scalev0RpHn/persist-text-scale-20250829.1718
+    persist-text-scale.el -> persist-text-scale.el
+Created persist-text-scale-20250829.1718.tar containing:
+  persist-text-scale-20250829.1718/
+  persist-text-scale-20250829.1718/persist-text-scale-pkg.el
+  persist-text-scale-20250829.1718/persist-text-scale.el
+ ✓ Success:
+  2025-09-02T00:57:20+0000  persist-text-scale-20250829.1718.entry
+  2025-09-02T00:57:20+0000  persist-text-scale-20250829.1718.tar
+Built persist-text-scale in 4.321s, finished at 2025-09-02T00:57:21+0000

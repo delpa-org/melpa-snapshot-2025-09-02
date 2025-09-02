@@ -1,0 +1,160 @@
+Package: emms
+Fetcher: git
+Source:  https://git.savannah.gnu.org/git/emms.git
+
+Updating /mnt/store/melpa/working/emms/
+Checking out 0f2942ef67c1fcb07d8292165d6493998b1c6c24
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/emms/
+  to /tmp/emmst6L4qN/emms-20250901.1602
+    emms-bookmarks.el -> emms-bookmarks.el
+    emms-browser.el -> emms-browser.el
+    emms-cache.el -> emms-cache.el
+    emms-compat.el -> emms-compat.el
+    emms-cue.el -> emms-cue.el
+    emms-filters.el -> emms-filters.el
+    emms-history.el -> emms-history.el
+    emms-i18n.el -> emms-i18n.el
+    emms-idapi-browser.el -> emms-idapi-browser.el
+    emms-idapi-musicbrainz.el -> emms-idapi-musicbrainz.el
+    emms-idapi.el -> emms-idapi.el
+    emms-info-exiftool.el -> emms-info-exiftool.el
+    emms-info-libtag.el -> emms-info-libtag.el
+    emms-info-metaflac.el -> emms-info-metaflac.el
+    emms-info-mp3info.el -> emms-info-mp3info.el
+    emms-info-native-flac.el -> emms-info-native-flac.el
+    emms-info-native-mp3.el -> emms-info-native-mp3.el
+    emms-info-native-ogg.el -> emms-info-native-ogg.el
+    emms-info-native-opus.el -> emms-info-native-opus.el
+    emms-info-native-spc.el -> emms-info-native-spc.el
+    emms-info-native-vorbis.el -> emms-info-native-vorbis.el
+    emms-info-native.el -> emms-info-native.el
+    emms-info-ogginfo.el -> emms-info-ogginfo.el
+    emms-info-opusinfo.el -> emms-info-opusinfo.el
+    emms-info-tinytag.el -> emms-info-tinytag.el
+    emms-info.el -> emms-info.el
+    emms-jack.el -> emms-jack.el
+    emms-last-played.el -> emms-last-played.el
+    emms-later-do.el -> emms-later-do.el
+    emms-librefm-scrobbler.el -> emms-librefm-scrobbler.el
+    emms-librefm-stream.el -> emms-librefm-stream.el
+    emms-listenbrainz-scrobbler.el -> emms-listenbrainz-scrobbler.el
+    emms-lyrics-lrclib.el -> emms-lyrics-lrclib.el
+    emms-lyrics.el -> emms-lyrics.el
+    emms-maint.el -> emms-maint.el
+    emms-mark.el -> emms-mark.el
+    emms-metaplaylist-mode.el -> emms-metaplaylist-mode.el
+    emms-mode-line-icon.el -> emms-mode-line-icon.el
+    emms-mode-line.el -> emms-mode-line.el
+    emms-mpris.el -> emms-mpris.el
+    emms-player-mpd.el -> emms-player-mpd.el
+    emms-player-mpg321-remote.el -> emms-player-mpg321-remote.el
+    emms-player-mplayer.el -> emms-player-mplayer.el
+    emms-player-mpv.el -> emms-player-mpv.el
+    emms-player-simple.el -> emms-player-simple.el
+    emms-player-vlc.el -> emms-player-vlc.el
+    emms-player-xine.el -> emms-player-xine.el
+    emms-playing-time.el -> emms-playing-time.el
+    emms-playlist-limit.el -> emms-playlist-limit.el
+    emms-playlist-mode.el -> emms-playlist-mode.el
+    emms-playlist-sort.el -> emms-playlist-sort.el
+    emms-radio-browser.el -> emms-radio-browser.el
+    emms-score.el -> emms-score.el
+    emms-setup.el -> emms-setup.el
+    emms-show-all.el -> emms-show-all.el
+    emms-source-beets.el -> emms-source-beets.el
+    emms-source-file.el -> emms-source-file.el
+    emms-source-playlist.el -> emms-source-playlist.el
+    emms-stream-info.el -> emms-stream-info.el
+    emms-streams.el -> emms-streams.el
+    emms-tag-editor.el -> emms-tag-editor.el
+    emms-tag-tracktag.el -> emms-tag-tracktag.el
+    emms-url.el -> emms-url.el
+    emms-volume-amixer.el -> emms-volume-amixer.el
+    emms-volume-mixerctl.el -> emms-volume-mixerctl.el
+    emms-volume-mpv.el -> emms-volume-mpv.el
+    emms-volume-pulse.el -> emms-volume-pulse.el
+    emms-volume-sndioctl.el -> emms-volume-sndioctl.el
+    emms-volume.el -> emms-volume.el
+    emms.el -> emms.el
+  ! doc/emms.texinfo -> emms.texinfo
+Generating emms.info
+Created emms-20250901.1602.tar containing:
+  emms-20250901.1602/
+  emms-20250901.1602/dir
+  emms-20250901.1602/emms-bookmarks.el
+  emms-20250901.1602/emms-browser.el
+  emms-20250901.1602/emms-cache.el
+  emms-20250901.1602/emms-compat.el
+  emms-20250901.1602/emms-cue.el
+  emms-20250901.1602/emms-filters.el
+  emms-20250901.1602/emms-history.el
+  emms-20250901.1602/emms-i18n.el
+  emms-20250901.1602/emms-idapi-browser.el
+  emms-20250901.1602/emms-idapi-musicbrainz.el
+  emms-20250901.1602/emms-idapi.el
+  emms-20250901.1602/emms-info-exiftool.el
+  emms-20250901.1602/emms-info-libtag.el
+  emms-20250901.1602/emms-info-metaflac.el
+  emms-20250901.1602/emms-info-mp3info.el
+  emms-20250901.1602/emms-info-native-flac.el
+  emms-20250901.1602/emms-info-native-mp3.el
+  emms-20250901.1602/emms-info-native-ogg.el
+  emms-20250901.1602/emms-info-native-opus.el
+  emms-20250901.1602/emms-info-native-spc.el
+  emms-20250901.1602/emms-info-native-vorbis.el
+  emms-20250901.1602/emms-info-native.el
+  emms-20250901.1602/emms-info-ogginfo.el
+  emms-20250901.1602/emms-info-opusinfo.el
+  emms-20250901.1602/emms-info-tinytag.el
+  emms-20250901.1602/emms-info.el
+  emms-20250901.1602/emms-jack.el
+  emms-20250901.1602/emms-last-played.el
+  emms-20250901.1602/emms-later-do.el
+  emms-20250901.1602/emms-librefm-scrobbler.el
+  emms-20250901.1602/emms-librefm-stream.el
+  emms-20250901.1602/emms-listenbrainz-scrobbler.el
+  emms-20250901.1602/emms-lyrics-lrclib.el
+  emms-20250901.1602/emms-lyrics.el
+  emms-20250901.1602/emms-maint.el
+  emms-20250901.1602/emms-mark.el
+  emms-20250901.1602/emms-metaplaylist-mode.el
+  emms-20250901.1602/emms-mode-line-icon.el
+  emms-20250901.1602/emms-mode-line.el
+  emms-20250901.1602/emms-mpris.el
+  emms-20250901.1602/emms-pkg.el
+  emms-20250901.1602/emms-player-mpd.el
+  emms-20250901.1602/emms-player-mpg321-remote.el
+  emms-20250901.1602/emms-player-mplayer.el
+  emms-20250901.1602/emms-player-mpv.el
+  emms-20250901.1602/emms-player-simple.el
+  emms-20250901.1602/emms-player-vlc.el
+  emms-20250901.1602/emms-player-xine.el
+  emms-20250901.1602/emms-playing-time.el
+  emms-20250901.1602/emms-playlist-limit.el
+  emms-20250901.1602/emms-playlist-mode.el
+  emms-20250901.1602/emms-playlist-sort.el
+  emms-20250901.1602/emms-radio-browser.el
+  emms-20250901.1602/emms-score.el
+  emms-20250901.1602/emms-setup.el
+  emms-20250901.1602/emms-show-all.el
+  emms-20250901.1602/emms-source-beets.el
+  emms-20250901.1602/emms-source-file.el
+  emms-20250901.1602/emms-source-playlist.el
+  emms-20250901.1602/emms-stream-info.el
+  emms-20250901.1602/emms-streams.el
+  emms-20250901.1602/emms-tag-editor.el
+  emms-20250901.1602/emms-tag-tracktag.el
+  emms-20250901.1602/emms-url.el
+  emms-20250901.1602/emms-volume-amixer.el
+  emms-20250901.1602/emms-volume-mixerctl.el
+  emms-20250901.1602/emms-volume-mpv.el
+  emms-20250901.1602/emms-volume-pulse.el
+  emms-20250901.1602/emms-volume-sndioctl.el
+  emms-20250901.1602/emms-volume.el
+  emms-20250901.1602/emms.el
+  emms-20250901.1602/emms.info
+ ✓ Success:
+  2025-09-02T00:20:27+0000  emms-20250901.1602.entry
+  2025-09-02T00:20:27+0000  emms-20250901.1602.tar
+Built emms in 6.647s, finished at 2025-09-02T00:20:28+0000

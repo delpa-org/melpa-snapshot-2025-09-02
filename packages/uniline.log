@@ -1,0 +1,27 @@
+Package: uniline
+Fetcher: github
+Source:  https://github.com/tbanel/uniline
+
+Updating /mnt/store/melpa/working/uniline/
+Checking out f851e5d612b0f2b2f0b7da55eb25b5d722252627
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/uniline/
+  to /tmp/unilinejQBhI3/uniline-20250831.820
+    uniline-core.el -> uniline-core.el
+    uniline-hydra.el -> uniline-hydra.el
+    uniline-transient.el -> uniline-transient.el
+    uniline.el -> uniline.el
+    uniline.info -> uniline.info
+Created uniline-20250831.820.tar containing:
+  uniline-20250831.820/
+  uniline-20250831.820/dir
+  uniline-20250831.820/uniline-core.el
+  uniline-20250831.820/uniline-hydra.el
+  uniline-20250831.820/uniline-pkg.el
+  uniline-20250831.820/uniline-transient.el
+  uniline-20250831.820/uniline.el
+  uniline-20250831.820/uniline.info
+ ✓ Success:
+  2025-09-02T01:13:45+0000  uniline-20250831.820.entry
+  2025-09-02T01:13:45+0000  uniline-20250831.820.tar
+Built uniline in 3.413s, finished at 2025-09-02T01:13:46+0000

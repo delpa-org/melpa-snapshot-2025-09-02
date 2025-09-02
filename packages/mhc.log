@@ -1,0 +1,66 @@
+Package: mhc
+Fetcher: github
+Source:  https://github.com/yoshinari-nomura/mhc
+
+Updating /mnt/store/melpa/working/mhc/
+Checking out 2b22bc6c2041170df40e96b718d4b99a8330e3e3
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mhc/
+  to /tmp/mhcba5rOi/mhc-20250423.342
+  ! emacs/mhc-calendar.el -> mhc-calendar.el
+  ! emacs/mhc-calfw.el -> mhc-calfw.el
+  ! emacs/mhc-compat.el -> mhc-compat.el
+  ! emacs/mhc-date.el -> mhc-date.el
+  ! emacs/mhc-day.el -> mhc-day.el
+  ! emacs/mhc-db.el -> mhc-db.el
+  ! emacs/mhc-draft.el -> mhc-draft.el
+  ! emacs/mhc-e21.el -> mhc-e21.el
+  ! emacs/mhc-face.el -> mhc-face.el
+  ! emacs/mhc-file.el -> mhc-file.el
+  ! emacs/mhc-guess.el -> mhc-guess.el
+  ! emacs/mhc-header.el -> mhc-header.el
+  ! emacs/mhc-logic.el -> mhc-logic.el
+  ! emacs/mhc-message.el -> mhc-message.el
+  ! emacs/mhc-minibuf.el -> mhc-minibuf.el
+  ! emacs/mhc-misc.el -> mhc-misc.el
+  ! emacs/mhc-parse.el -> mhc-parse.el
+  ! emacs/mhc-process.el -> mhc-process.el
+  ! emacs/mhc-ps.el -> mhc-ps.el
+  ! emacs/mhc-record.el -> mhc-record.el
+  ! emacs/mhc-schedule.el -> mhc-schedule.el
+  ! emacs/mhc-summary.el -> mhc-summary.el
+  ! emacs/mhc-sync.el -> mhc-sync.el
+  ! emacs/mhc-vars.el -> mhc-vars.el
+  ! emacs/mhc.el -> mhc.el
+Created mhc-20250423.342.tar containing:
+  mhc-20250423.342/
+  mhc-20250423.342/mhc-calendar.el
+  mhc-20250423.342/mhc-calfw.el
+  mhc-20250423.342/mhc-compat.el
+  mhc-20250423.342/mhc-date.el
+  mhc-20250423.342/mhc-day.el
+  mhc-20250423.342/mhc-db.el
+  mhc-20250423.342/mhc-draft.el
+  mhc-20250423.342/mhc-e21.el
+  mhc-20250423.342/mhc-face.el
+  mhc-20250423.342/mhc-file.el
+  mhc-20250423.342/mhc-guess.el
+  mhc-20250423.342/mhc-header.el
+  mhc-20250423.342/mhc-logic.el
+  mhc-20250423.342/mhc-message.el
+  mhc-20250423.342/mhc-minibuf.el
+  mhc-20250423.342/mhc-misc.el
+  mhc-20250423.342/mhc-parse.el
+  mhc-20250423.342/mhc-pkg.el
+  mhc-20250423.342/mhc-process.el
+  mhc-20250423.342/mhc-ps.el
+  mhc-20250423.342/mhc-record.el
+  mhc-20250423.342/mhc-schedule.el
+  mhc-20250423.342/mhc-summary.el
+  mhc-20250423.342/mhc-sync.el
+  mhc-20250423.342/mhc-vars.el
+  mhc-20250423.342/mhc.el
+ ✓ Success:
+  2025-09-02T00:46:03+0000  mhc-20250423.342.entry
+  2025-09-02T00:46:03+0000  mhc-20250423.342.tar
+Built mhc in 6.412s, finished at 2025-09-02T00:46:04+0000

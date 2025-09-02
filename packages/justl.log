@@ -1,0 +1,18 @@
+Package: justl
+Fetcher: github
+Source:  https://github.com/psibi/justl.el
+
+Updating /mnt/store/melpa/working/justl/
+Checking out c126a60a21dbc71151f17819df500d150d9b273e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/justl/
+  to /tmp/justliX1SqM/justl-20250703.1538
+    justl.el -> justl.el
+Created justl-20250703.1538.tar containing:
+  justl-20250703.1538/
+  justl-20250703.1538/justl-pkg.el
+  justl-20250703.1538/justl.el
+ ✓ Success:
+  2025-09-02T00:39:51+0000  justl-20250703.1538.entry
+  2025-09-02T00:39:51+0000  justl-20250703.1538.tar
+Built justl in 4.538s, finished at 2025-09-02T00:39:53+0000

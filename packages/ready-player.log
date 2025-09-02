@@ -1,0 +1,20 @@
+Package: ready-player
+Fetcher: github
+Source:  https://github.com/xenodium/ready-player
+
+Updating /mnt/store/melpa/working/ready-player/
+Checking out c6597274617c4431da99e429afa8e37b5ebf556c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ready-player/
+  to /tmp/ready-playernBjZo7/ready-player-20250901.1126
+    ready-player-dired.el -> ready-player-dired.el
+    ready-player.el -> ready-player.el
+Created ready-player-20250901.1126.tar containing:
+  ready-player-20250901.1126/
+  ready-player-20250901.1126/ready-player-dired.el
+  ready-player-20250901.1126/ready-player-pkg.el
+  ready-player-20250901.1126/ready-player.el
+ ✓ Success:
+  2025-09-02T01:02:04+0000  ready-player-20250901.1126.entry
+  2025-09-02T01:02:03+0000  ready-player-20250901.1126.tar
+Built ready-player in 3.104s, finished at 2025-09-02T01:02:04+0000
